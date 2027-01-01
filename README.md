@@ -4,7 +4,7 @@ DataFlow is a Python-based web application that helps users clean Excel datasets
 
 ## 🚀 Live Demo
 
-**Live Application:** [DataFlow – Excel Data Cleaner]([https://dataflow-excel.streamlit.app/])
+**Live Application:** https://dataflow-excel.streamlit.app/
 
 ## 📌 Project Overview
 
